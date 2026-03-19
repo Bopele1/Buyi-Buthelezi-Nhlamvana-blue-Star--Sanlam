@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buyi Buthelezi - Sanlam Financial Advisor</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: linear-gradient(to right, #004481, #0077b6, #90e0ef);
+      color: #333;
+    }
+    header {
+      background: #002d5a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header img.logo {
+      max-height: 130px;
+      display: block;
+      margin: 0 auto 10px;
+      border-radius: 8px;
+    }
+    .header-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .header-content h1 {
+      font-size: 1.4em; /* Reduced heading size */
+      margin: 5px 0;
+    }
+    .header-content img.profile {
+      max-height: 140px;
+      border-radius: 50%;
+    }
+    .hero {
+      background: url('https://cdn.pixabay.com/photo/2017/01/10/19/05/financial-1966556_1280.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      animation: fadeIn 2s ease;
+    }
+    .hero h1 { font-size: 2em; } /* Resized hero heading */
+    nav {
+      background: #001f3f;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+      background: rgba(240,248,255,0.95);
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+      margin-top: 30px;
+      animation: slideIn 1.5s ease;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+    .service-box {
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 8px;
+      width: 200px;
+      margin: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    .service-box h3 {
+      color: #004481;
+      margin-top: 8px;
+      font-size: 1em;
+    }
+    .service-box img {
+      width: 70px;
+      height: 70px;
+      object-fit: contain;
+      margin-bottom: 8px;
+    }
+    .contact-info span {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 5px 0;
+      font-size: 0.95em;
+    }
+    .contact-info img {
+      width: 18px;
+      height: 18px;
+    }
+    footer {
+      background: #002d5a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+    @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+    @keyframes slideIn { from {transform:translateY(50px); opacity:0;} to {transform:translateY(0); opacity:1;} }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img class="logo" src="https://media.licdn.com/dms/image/v2/C4D0BAQHZY4D2inn4Jg/company-logo_200_200/company-logo_200_200/0/1670410515068?e=2147483647&v=beta&t=OjlEnFydqFMNBKmeC2gb_wOpBuzLo_pvf9H9IcdNkhs" alt="Sanlam Logo">
+    <div class="header-content">
+      <h1>Buyi Buthelezi - Sanlam Financial Advisor</h1>
+      <img class="profile" src="https://www.sanlamadvice.co.za/bluestar/nhlamvana/images/2023" alt="Buyi Buthelezi Profile Photo">
+    </div>
+  </header>
+
+  <div class="hero">
+    <h1>Secure Your Financial Future Today</h1>
+  </div>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am Buyi Buthelezi, a dedicated financial advisor at Sanlam, based in Newcastle CBD. My mission is to provide trusted financial guidance and help clients achieve stability, growth, and peace of mind.</p>
+  </section>
+
+  <section id="services">
+   <h2>My Services</h2>
+    <div class="services">
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Financial Planning">
+        <h3>Financial Planning</h3>
+        <p>We create a personalized roadmap balancing income, expenses, and investments to achieve your long-term goals.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135706.png" alt="Retirement">
+        <h3>Retirement</h3>
+        <p>Plan for a secure retirement with tailored savings strategies, pension options, and investment portfolios.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135712.png" alt="Insurance">
+        <h3>Insurance</h3>
+        <p>Protect yourself and your family with comprehensive life, funeral, and risk insurance solutions.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135719.png" alt="Health">
+        <h3>Health</h3>
+        <p>Access health insurance plans that cover medical expenses and ensure peace of mind during emergencies.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135723.png" alt="Investments">
+        <h3>Investments</h3>
+        <p>Grow your wealth through diversified investment opportunities, tailored to your risk profile and goals.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135729.png" alt="Wealth">
+        <h3>Wealth</h3>
+        <p>Wealth management services to preserve and grow your assets, ensuring financial stability for generations.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135732.png" alt="Credit">
+        <h3>Credit</h3>
+        <p>Get guidance on managing credit, loans, and debt responsibly to maintain financial health.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-info">
+      <span>
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email">
+        buyi.buthelezi@sanlam4u.co.za
+      </span>
+      <span>
+        <img src="https://cdn-icons-png.flaticon.com/512/724/724664.png" alt="Phone">
+        072 466 8141
+      </span>
+      <span>
+        <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="Location">
+        27 Scott Street, Opposite Standard Bank, Old Mutual Arcade, Newcastle 2940
+      </span>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Buyi Buthelezi | Sanlam Financial Advisor</p>
+  </footer>
+
+</body>
+</html>
